@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # vector-lab
 
 A small C++17 project built around the idea of a dynamic array.
@@ -29,3 +30,6 @@ Linux/macOS terminal.
 
 DynArray allocates with `new T[]`, so the element type needs a default
 constructor.
+=======
+# C-projects
+>>>>>>> a91450981b708d74aa881ae53379228f4e931e37
